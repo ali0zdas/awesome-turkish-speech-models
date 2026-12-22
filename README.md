@@ -1,10 +1,10 @@
 # Awesome Turkish Speech Models [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<a href="https://github.com/ali0zdas/awesome-turkish-speech-models"><img src="assets/logo.svg" align="right" width="200" alt="Turkish speech waveform emblem"></a>
+
 > A curated list of ready-to-use, open-weight **Turkish Text-to-Speech (TTS)** and **Speech-to-Text (STT / ASR)** models.
 
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
-[![Awesome Lint](https://github.com/ali0zdas/Awesome-Turkish-Speech-Models/actions/workflows/lint.yml/badge.svg)](https://github.com/ali0zdas/Awesome-Turkish-Speech-Models/actions/workflows/lint.yml)
 
 This list focuses strictly on pre-trained and fine-tuned models with downloadable weights ready for inference, local deployment, or voice agent pipelines.
 
@@ -56,7 +56,6 @@ This list focuses strictly on pre-trained and fine-tuned models with downloadabl
 | **Whisper Large-v3-Turbo** | Encoder-Decoder         |    809M     | MIT licensed, strong speed-to-accuracy ratio          | GPU (4–6 GB VRAM) |
 | **TurkMedSTT General**     | Whisper Large-v3 LoRA   |    1.55B    | Apache-2.0, trained on 140h balanced Turkish          | GPU (6–8 GB VRAM) |
 | **BuzzASR Turkish**        | Whisper Large-v3        |    1.55B    | SOTA open CER on combined FLEURS + Common Voice       | GPU (6–8 GB VRAM) |
-| **Kashgari-Large v1.0**    | Large ASR (CTranslate2) |     2B      | 4.53% FLEURS WER, 5.39% Common Voice 17 WER           | GPU (8+ GB VRAM)  |
 | **Bitig-Large v1.0**       | Large ASR (CTranslate2) |     2B      | 4.69% FLEURS WER, evaluated across parliament & calls | GPU (8+ GB VRAM)  |
 
 ## Text-to-Speech (TTS) Models
@@ -66,40 +65,33 @@ This list focuses strictly on pre-trained and fine-tuned models with downloadabl
 - [Ahenk TTS](https://huggingface.co/ozgurguler/ahenk-tts-tr) - CC-BY-4.0 licensed Turkish TTS model built on the VoxCPM architecture.
 - [Anka TTS](https://huggingface.co/krmkayabasi/Anka-TTS) - 336M-parameter Turkish TTS model supporting reference audio voice cloning.
 - [Antalia Mini](https://huggingface.co/cloud0day3/antalia-mini) - Compact Turkish TTS model packaged with a standalone Python wheel for quick installation.
-- [DizgeTTS-Antalia](https://huggingface.co/iatagun/DizgeTTS-Antalia) - Turkish TTS model developed alongside the DizgeBERT G2P pipeline.
 - [Drama-3 TR Speaker](https://huggingface.co/kasparovabi/drama-3-tr-speaker) - Turkish speaker adaptation built on the Fish Audio Drama-3 architecture.
 - [Drifting-TTS-TR](https://huggingface.co/Vyvo/drifting-tts-tr) - Experimental Turkish speech synthesis checkpoint.
 - [EMA Lightning](https://huggingface.co/canberkkkkkk/ema-lightning) - Apache-2.0 flow-matching Turkish TTS model known for low WER and natural prosody.
-- [F5-TTS-Turkish](https://huggingface.co/marduk-ra/F5-TTS-Turkish) - Community Turkish fine-tune of the non-autoregressive F5-TTS flow-matching model for zero-shot voice cloning.
 - [Freya-TTS](https://huggingface.co/freyavoice/Freya-TTS) - 0.2B-parameter Turkish TTS model with a lightweight `freyatts` Python inference package.
 - [Gokbilge TTS](https://github.com/gokbilge/gokbilge-tts) - Open-source Turkish TTS built on VITS/Piper and trained on the ISSAI Turkish speech corpus.
 - [Kani-TTS-400M-TR](https://huggingface.co/Anilosan15/kani-tts-400m-0.3-tr) - 400M-parameter Turkish text-to-speech model.
 - [Kikiri Turkish Base](https://huggingface.co/duxx/kikiri-turkish-base) - Base Turkish text-to-speech checkpoint.
 - [Kizagan-TTS-v1.0](https://huggingface.co/AlicanKiraz0/Kizagan-TTS-v1.0) - 2B-parameter open-weight Turkish speech synthesis model.
 - [Nefes 0.5](https://huggingface.co/alicangunduz/nefes-0.5) - Community Turkish text-to-speech model.
-- [Okur TTS](https://huggingface.co/ahakan/okur-tts) - Turkish text-to-speech checkpoint focused on clear narration.
 - [Orpheus-KhanAcademy-TR](https://huggingface.co/kadirnar/Orpheus-KhanAcademy-TR) - 3B Orpheus TTS fine-tune trained on Turkish educational narration.
 - [Orpheus-TTS-Turkish](https://huggingface.co/Karayakar/Orpheus-TTS-Turkish-PT-5000) - 3B Llama-3.2-based Turkish TTS fine-tune supporting inline non-verbal cues like laughter and sighs.
-- [Qwen3-TTS-Turkish](https://huggingface.co/hcfk/qwen3-tts-turkish) - Turkish LoRA adaptation of `Qwen/Qwen3-TTS-0.6B-Base`.
 - [Trendyol-TTS](https://huggingface.co/Trendyol/Trendyol-TTS) - 2.38B-parameter Turkish TTS model fine-tuned on `openbmb/VoxCPM2` with merged weights.
 - [Yazgi-TTS-1](https://huggingface.co/erkamk/yazgi-tts-1) - Turkish text-to-speech model trained across multiple Turkish speech corpora.
-- [Zerre TTS](https://huggingface.co/erkint/zerre-tts) - Lightweight community Turkish TTS checkpoint.
 
 ### Lightweight & Edge (CPU / ONNX / Browser)
 
 - [Ahenk Cep](https://huggingface.co/ozgurguler/ahenk-cep-tr) - Distilled 8.6M-parameter (34 MB FP32) EMA Lightning student model fast enough to run in web browsers.
 - [Clarvia-TTS-Tiny](https://huggingface.co/wite-tech/clarvia-tts-tiny) - Ultra-small 4.54M-parameter Turkish TTS model built for resource-constrained edge environments.
 - [Meta MMS-TTS (tur)](https://huggingface.co/facebook/mms-tts-tur) - 36.3M-parameter VITS Turkish checkpoint from Meta's Massively Multilingual Speech project.
-- [Piper TTS](https://github.com/rhasspy/piper) - Fast local neural TTS system powered by ONNX Runtime, with Turkish voices (`tr_TR-dfki-medium`, `tr_TR-fgl-medium`) hosted in [piper-voices](https://huggingface.co/rhasspy/piper-voices).
+- [Piper TTS](https://github.com/OHF-Voice/piper1-gpl) - Fast local neural TTS system powered by ONNX Runtime, with Turkish voices (`tr_TR-dfki-medium`, `tr_TR-fgl-medium`) hosted in [piper-voices](https://huggingface.co/rhasspy/piper-voices).
 - [Pocket-TTS Turkish](https://huggingface.co/wite-tech/pocket-tts-turkish) - 0.1B-parameter compact Turkish TTS model for local deployment.
 - [Seda-TTS v0.1](https://huggingface.co/atasoglu/seda-tts-v0.1) - Small low-latency Turkish TTS running on a single CPU thread with ~0.1 s time-to-first-audio.
 
 ### Multilingual Foundation & Zero-Shot Cloning
 
 - [Audio8-TTS-Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - 0.6B-parameter fast multilingual TTS checkpoint supporting Turkish.
-- [Bark](https://huggingface.co/suno/bark) - Transformer-based text-to-audio model supporting expressive Turkish speech and non-verbal sounds (lighter variant: [bark-small](https://huggingface.co/suno/bark-small)).
 - [Chatterbox](https://huggingface.co/ResembleAI/chatterbox) - MIT-licensed multilingual zero-shot TTS supporting Turkish, with a ready-to-use [ONNX export](https://huggingface.co/onnx-community/chatterbox-multilingual-ONNX).
-- [Coqui XTTS-v2](https://huggingface.co/coqui/XTTS-v2) - Multilingual TTS model with native Turkish support, 6-second voice cloning, and low-latency streaming.
 - [Fish Audio Drama-3](https://huggingface.co/fishaudio/drama-3) - 36B-parameter expressive multilingual speech synthesis model.
 - [Fish Audio S2-Pro](https://huggingface.co/fishaudio/s2-pro) - 5B-parameter multilingual TTS model with zero-shot voice cloning.
 - [Higgs-TTS-3-4B](https://huggingface.co/bosonai/higgs-tts-3-4b) - 5B-parameter multilingual speech generation model from Boson AI.
@@ -130,7 +122,6 @@ This list focuses strictly on pre-trained and fine-tuned models with downloadabl
 
 - [Bitig-Large v1.0](https://huggingface.co/turkish-sa-asr/bitig-large-v1.0) - 2B-parameter Turkish ASR model with CTranslate2 builds, scoring 4.69% WER on FLEURS Turkish.
 - [BuzzASR Turkish](https://huggingface.co/BuzzASR/turkish) - Monolingual Whisper Large-v3 fine-tune (EMNLP 2026 Findings) achieving state-of-the-art open-source CER on combined FLEURS and Common Voice Turkish test sets.
-- [Kashgari-Large v1.0](https://huggingface.co/turkish-sa-asr/kashgari-large-v1.0) - 2B-parameter Turkish ASR research model with CTranslate2 support, reporting 4.53% WER on FLEURS and 5.39% WER on Common Voice 17.
 - [TurkMedSTT General](https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general) - Apache-2.0 merged LoRA fine-tune of Whisper Large-v3 trained on ~140 hours of balanced Turkish speech.
 - [TurkMedSTT Medical](https://huggingface.co/turkmedstt/whisper-large-v3-turkish-medical) - Domain-adapted Turkish medical speech recognition model built on Whisper Large-v3.
 - [Wav2Vec2-Large-XLSR-53-Turkish](https://huggingface.co/mpoyraz/wav2vec2-xls-r-300m-cv7-turkish) - 300M-parameter CTC acoustic model fine-tuned on Mozilla Common Voice Turkish.
