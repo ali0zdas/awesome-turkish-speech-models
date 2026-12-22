@@ -87,6 +87,7 @@ This list focuses strictly on pre-trained and fine-tuned models with downloadabl
 - [Piper TTS](https://github.com/OHF-Voice/piper1-gpl) - Fast local neural TTS system powered by ONNX Runtime, with Turkish voices (`tr_TR-dfki-medium`, `tr_TR-fgl-medium`) hosted in [piper-voices](https://huggingface.co/rhasspy/piper-voices).
 - [Pocket-TTS Turkish](https://huggingface.co/wite-tech/pocket-tts-turkish) - 0.1B-parameter compact Turkish TTS model for local deployment.
 - [Seda-TTS v0.1](https://huggingface.co/atasoglu/seda-tts-v0.1) - Small low-latency Turkish TTS running on a single CPU thread with ~0.1 s time-to-first-audio.
+- [Seslen TTS](https://huggingface.co/seslen-tr/seslen-tts) - CC-BY-SA-4.0 Turkish StyleTTS2 student distilled from VoxCPM2-generated data, with 16 designed voices, 9 emotions, and CPU-only inference through ONNX Runtime.
 
 ### Multilingual Foundation & Zero-Shot Cloning
 
@@ -122,6 +123,7 @@ This list focuses strictly on pre-trained and fine-tuned models with downloadabl
 
 - [Bitig-Large v1.0](https://huggingface.co/turkish-sa-asr/bitig-large-v1.0) - 2B-parameter Turkish ASR model with CTranslate2 builds, scoring 4.69% WER on FLEURS Turkish.
 - [BuzzASR Turkish](https://huggingface.co/BuzzASR/turkish) - Monolingual Whisper Large-v3 fine-tune (EMNLP 2026 Findings) achieving state-of-the-art open-source CER on combined FLEURS and Common Voice Turkish test sets.
+- [Cohere Transcribe 2.0 Nano TR](https://huggingface.co/ekremcet/cohere-transcribe-2.0-nano-tr) - Apache-2.0 456M-parameter FastConformer ASR fine-tune for Turkish with punctuated, cased output, reporting 13.02% WER on FLEURS-TR test.
 - [TurkMedSTT General](https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general) - Apache-2.0 merged LoRA fine-tune of Whisper Large-v3 trained on ~140 hours of balanced Turkish speech.
 - [TurkMedSTT Medical](https://huggingface.co/turkmedstt/whisper-large-v3-turkish-medical) - Domain-adapted Turkish medical speech recognition model built on Whisper Large-v3.
 - [Wav2Vec2-Large-XLSR-53-Turkish](https://huggingface.co/mpoyraz/wav2vec2-xls-r-300m-cv7-turkish) - 300M-parameter CTC acoustic model fine-tuned on Mozilla Common Voice Turkish.
@@ -134,6 +136,7 @@ This list focuses strictly on pre-trained and fine-tuned models with downloadabl
 - [Meta SeamlessM4T v2 Large](https://huggingface.co/facebook/seamless-m4t-v2-large) - Multimodal speech recognition and speech translation model with full Turkish audio and text support.
 - [Microsoft VibeVoice-ASR](https://huggingface.co/microsoft/VibeVoice-ASR) - 9B-parameter multilingual speech recognition model.
 - [NVIDIA Nemotron-3.5-Transcribe](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B) - Large-scale multilingual MoE transcription model supporting Turkish.
+- [OpenAI Whisper Large-v3](https://huggingface.co/openai/whisper-large-v3) - Apache-2.0 1.55B-parameter multilingual Whisper checkpoint with Turkish support, offering higher accuracy than Large-v3-Turbo at slower decoding speeds.
 - [OpenAI Whisper Large-v3-Turbo](https://huggingface.co/openai/whisper-large-v3-turbo) - MIT-licensed 809M-parameter pruned Whisper v3 delivering high Turkish accuracy at fast decoding speeds.
 - [Qwen3-ASR-0.6B](https://huggingface.co/Qwen/Qwen3-ASR-0.6B) - Compact multilingual automatic speech recognition model from the Qwen3-ASR family.
 - [Qwen3-ASR-1.7B](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) - High-accuracy 1.7B-parameter multilingual ASR checkpoint compatible with Hugging Face `transformers`.
@@ -150,6 +153,7 @@ This list focuses strictly on pre-trained and fine-tuned models with downloadabl
 
 - [Atasoglu Turkish STT Collection](https://huggingface.co/collections/atasoglu/turkish-stt-asr-models) - Actively maintained Hugging Face collection tracking open Turkish ASR checkpoints.
 - [Atasoglu Turkish TTS Collection](https://huggingface.co/collections/atasoglu/turkish-tts-models) - Actively maintained Hugging Face collection cataloging Turkish-native and multilingual TTS models.
+- [COSMOS Speech Benchmark](https://huggingface.co/spaces/ytu-ce-cosmos/Turkish-Speech-Benchmark) - Yıldız Technical University benchmark comparing open-weight and API-based Turkish ASR and TTS systems on real telephone calls and clean synthetic speech with WER, CER, and UTMOS metrics.
 - [Turkish-SA-ASR Collection](https://huggingface.co/collections/turkish-sa-asr/turkish-speech-recognition) - Research collection publishing CTranslate2-ready Turkish ASR models and standardized evaluation scripts.
 - [TurkMedSTT Benchmark & Models](https://huggingface.co/turkmedstt) - Organization hosting the 20-model, 1,060-clip `turkish-asr-benchmark` and medical/general Turkish ASR evaluations.
 - [Turkish Speech & Text Collection](https://huggingface.co/collections/yagmurtuncer/turkish-speech-and-text-turkce-ses-ve-metin) - Community hub covering Turkish ASR leaderboards, synthetic speech, and Damga text normalization.
