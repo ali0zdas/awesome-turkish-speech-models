@@ -1,50 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Turkish speech waveform emblem">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Awesome Turkish Speech Models Logo</title>
+  <desc id="logo-desc">A rounded crimson emblem with a centered white speech bubble containing a five-bar red acoustic waveform, and a crisp white crescent and star in the top-right corner.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#1E2A4A"/>
+      <stop offset="0" stop-color="#E31E38"/>
+      <stop offset="0.55" stop-color="#C8102E"/>
+      <stop offset="1" stop-color="#960B21"/>
     </linearGradient>
-    <radialGradient id="glowCrimson" cx="0.2" cy="0.15" r="0.75">
-      <stop offset="0" stop-color="#E11D48" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#E11D48" stop-opacity="0"/>
+    <radialGradient id="sheen" cx="0.22" cy="0.12" r="0.65">
+      <stop offset="0" stop-color="#FF6B7D" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FF6B7D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowTeal" cx="0.85" cy="0.9" r="0.65">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF3B5C"/>
-      <stop offset="1" stop-color="#FFB020"/>
-    </linearGradient>
-    <mask id="crescentMask">
-      <rect width="512" height="512" fill="#000000"/>
-      <circle cx="380" cy="104" r="32" fill="#FFFFFF"/>
-      <circle cx="396" cy="95" r="27" fill="#000000"/>
-    </mask>
   </defs>
 
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <rect width="512" height="512" rx="112" fill="url(#glowCrimson)"/>
-  <rect width="512" height="512" rx="112" fill="url(#glowTeal)"/>
-  <rect x="14" y="14" width="484" height="484" rx="100" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="4"/>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#sheen)"/>
+  <rect x="10" y="10" width="492" height="492" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2.5"/>
 
-  <g mask="url(#crescentMask)">
-    <rect x="330" y="60" width="120" height="90" fill="#FF4D6D"/>
+  <!-- Top-right crisp white Turkish crescent & star -->
+  <g transform="translate(390 100)" fill="#FFFFFF">
+    <path d="M 3.6 -21.7 A 32 32 0 1 0 3.6 21.7 A 25.5 25.5 0 1 1 3.6 -21.7 Z"/>
+    <g transform="translate(24 0) rotate(-18)">
+      <path d="M 0 -13.5 L 3.3 -4.6 L 12.8 -4.2 L 5.4 1.7 L 7.9 10.9 L 0 5.7 L -7.9 10.9 L -5.4 1.7 L -12.8 -4.2 L -3.3 -4.6 Z"/>
+    </g>
   </g>
-  <path d="M428 85 L431.17 93.63 L440.36 93.98 L433.14 99.67 L435.64 108.52 L428 103.4 L420.36 108.52 L422.86 99.67 L415.64 93.98 L424.83 93.63 Z" fill="#FFD166"/>
 
-  <path d="M150 390 L128 442 Q124 450 136 444 L220 394 Z" fill="#FFFFFF"/>
-  <rect x="88" y="176" width="336" height="216" rx="56" fill="#FFFFFF"/>
+  <!-- Seamless single-path white speech bubble -->
+  <path d="M 152 178 H 360 A 58 58 0 0 1 418 236 V 316 A 58 58 0 0 1 360 374 H 204 L 146 420 Q 134 429 138 414 L 146 373 A 58 58 0 0 1 94 316 V 236 A 58 58 0 0 1 152 178 Z" fill="#FFFFFF"/>
 
-  <g fill="url(#wave)">
-    <rect x="120" y="258" width="16" height="52" rx="8"/>
-    <rect x="152" y="236" width="16" height="96" rx="8"/>
-    <rect x="184" y="218" width="16" height="132" rx="8"/>
-    <rect x="216" y="246" width="16" height="76" rx="8"/>
-    <rect x="248" y="210" width="16" height="148" rx="8"/>
-    <rect x="280" y="232" width="16" height="104" rx="8"/>
-    <rect x="312" y="250" width="16" height="68" rx="8"/>
-    <rect x="344" y="224" width="16" height="120" rx="8"/>
-    <rect x="376" y="256" width="16" height="56" rx="8"/>
+  <!-- Balanced five-bar crimson acoustic waveform -->
+  <g fill="#C8102E">
+    <rect x="160" y="250" width="22" height="52" rx="11"/>
+    <rect x="202" y="224" width="22" height="104" rx="11"/>
+    <rect x="245" y="206" width="22" height="140" rx="11"/>
+    <rect x="288" y="228" width="22" height="96" rx="11"/>
+    <rect x="330" y="252" width="22" height="48" rx="11"/>
   </g>
 </svg>
